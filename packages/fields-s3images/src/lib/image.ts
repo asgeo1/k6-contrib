@@ -66,12 +66,12 @@ const imagesOutputFields = graphql.fields<Omit<ImagesData, 'size'>>()({
   filesize: graphql.field({ type: graphql.nonNull(graphql.Int) }),
   width: graphql.field({ type: graphql.nonNull(graphql.Int) }),
   height: graphql.field({ type: graphql.nonNull(graphql.Int) }),
-  sizesMeta: graphql.field({
-    type: graphql.JSON,
-    resolve(data) {
-      return data.sizesMeta; // TODO type
-    },
-  }),
+  // sizesMeta: graphql.field({
+  //   type: graphql.JSON,
+  //   resolve(data) {
+  //     return data.sizesMeta; // TODO type
+  //   },
+  // }),
   extension: graphql.field({ type: graphql.nonNull(ImageExtensionEnum) }),
   ref: graphql.field({
     type: graphql.nonNull(graphql.String),
