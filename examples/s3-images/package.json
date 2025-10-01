@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@k6-contrib/fields-s3-images": "^6.0.0",
-    "@keystone-6/core": "^6.2.0",
+    "@keystone-6/core": "^6.5.1",
     "dotenv": "^16.0.0",
     "graphql": "^16.8.1",
     "graphql-upload": "^15.0.2",
